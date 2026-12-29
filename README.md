@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة cairosvg للغة APL
 
 تحويل SVG. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cairosvg`.
